@@ -854,6 +854,8 @@
       z-index: 1;
     }
     .hero-inner { position: relative; z-index: 2; width: 100%; max-width: 1200px; margin: 0 auto; }
+    .hero-bubbles { display: flex; flex-wrap: wrap; justify-content: flex-start; gap: 10px; margin-bottom: 32px; }
+    .hero-bubbles .hero-rating { margin-bottom: 0 !important; }
     .hero-full .hero-rating {
       background: rgba(255,255,255,0.1);
       border: 1px solid rgba(255,255,255,0.18);
@@ -1068,9 +1070,15 @@
   <header class="hero-full">
     <img class="hero-bg" src="/images/img-living.jpg" alt="Twilight exterior photo of a modern ranch home">
     <div class="hero-inner">
-      <div class="hero-rating reveal">
-        <span class="stars">★★★★★</span>
-        <span>Zillow Preferred Photographer</span>
+      <div class="hero-bubbles reveal">
+        <div class="hero-rating">
+          <span class="stars">★★★★★</span>
+          <span>Zillow Preferred Photographer</span>
+        </div>
+        <div class="hero-rating">
+          <span class="stars">✈</span>
+          <span>FAA-Certified Drone Pilot</span>
+        </div>
       </div>
       <h1 class="hero-title reveal">Not just photos.<br><em>Results.</em></h1>
       <p class="hero-sub reveal">Professional real estate photography, aerial drone, 3D tours, and cinematic video, delivered next day. Built for realtors who close deals.</p>
@@ -1087,7 +1095,6 @@
         <div class="stat"><span class="num">$0</span><span class="lbl">Due until delivery</span></div>
       </div>
     </div>
-    <span class="hero-badge reveal reveal-delay-3">FAA-Certified Drone</span>
   </header>
 
   <!-- TRUST STRIP -->
