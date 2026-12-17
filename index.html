@@ -659,112 +659,6 @@
     .cta-left .display-heading { color: var(--ink); }
     .cta-left p { color: rgba(18,18,18,0.7); }
 
-    /* ── VIDEO ── */
-    .video-section {
-      background: var(--ink);
-      position: relative;
-      overflow: hidden;
-    }
-    .video-section::before, .video-section::after {
-      content: "";
-      position: absolute;
-      width: 620px; height: 620px;
-      border-radius: 50%;
-      filter: blur(120px);
-      opacity: 0.18;
-      pointer-events: none;
-    }
-    .video-section::before { background: var(--gold); top: -200px; left: -160px; }
-    .video-section::after { background: var(--bronze); bottom: -240px; right: -160px; }
-    .video-section .section { position: relative; z-index: 1; }
-    .video-section .overline { color: rgba(250,245,241,0.5); }
-    .video-section .display-heading { color: var(--cream); }
-    .video-section .body-large { color: rgba(250,245,241,0.7); }
-    .video-intro {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-end;
-      gap: 32px;
-      flex-wrap: wrap;
-      margin-bottom: 56px;
-    }
-    .video-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      grid-template-rows: auto auto;
-      gap: 16px;
-    }
-    .v-card {
-      position: relative;
-      border-radius: 24px;
-      overflow: hidden;
-      min-height: 300px;
-      display: flex;
-      flex-direction: column;
-      justify-content: flex-end;
-      padding: 28px;
-      color: var(--white);
-      border: 1px solid rgba(255,255,255,0.08);
-      transition: transform 0.25s, box-shadow 0.25s;
-    }
-    .v-card:hover { transform: translateY(-4px); box-shadow: 0 24px 60px rgba(0,0,0,0.35); }
-    .v-card img {
-      position: absolute; inset: 0;
-      width: 100%; height: 100%;
-      object-fit: cover;
-      transition: transform 0.6s ease;
-    }
-    .v-card:hover img { transform: scale(1.05); }
-    .v-card::after {
-      content: "";
-      position: absolute; inset: 0;
-      background: linear-gradient(180deg, rgba(18,18,18,0) 30%, rgba(18,18,18,0.92) 100%);
-    }
-    .v-card > *:not(img) { position: relative; z-index: 1; }
-    .v-wide { grid-column: span 2; min-height: 380px; }
-    .v-tall { grid-row: span 2; }
-    .v-format {
-      position: absolute !important;
-      top: 20px; left: 20px;
-      display: inline-flex; align-items: center; gap: 6px;
-      padding: 6px 12px;
-      border-radius: 9999px;
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--ink);
-    }
-    .fmt-gold { background: var(--gold); }
-    .fmt-champagne { background: var(--champagne); }
-    .fmt-gold-light { background: var(--gold-light); }
-    .fmt-white { background: var(--white); }
-    .v-name { font-size: 22px; font-weight: 700; margin-bottom: 6px; }
-    .v-desc { font-size: 14px; color: rgba(255,255,255,0.75); line-height: 1.55; max-width: 440px; margin-bottom: 14px; }
-    .v-price { font-size: 13px; font-weight: 600; color: rgba(255,255,255,0.9); }
-    .v-price strong { font-family: 'DM Serif Display', serif; font-size: 24px; font-weight: 400; margin-left: 4px; }
-    .tour-strip {
-      margin-top: 16px;
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 16px;
-    }
-    .tour-item {
-      background: rgba(255,255,255,0.06);
-      border: 1px solid rgba(255,255,255,0.1);
-      border-radius: 20px;
-      padding: 24px 28px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 20px;
-      color: var(--cream);
-    }
-    .tour-item .ti-name { font-weight: 700; font-size: 16px; }
-    .tour-item .ti-desc { font-size: 13px; color: rgba(250,245,241,0.6); }
-    .tour-item .ti-price { font-family: 'DM Serif Display', serif; font-size: 24px; white-space: nowrap; }
-    .tour-item .ti-price small { font-family: 'DM Sans', sans-serif; font-size: 12px; opacity: 0.6; margin-right: 4px; }
-
     /* ── PACKAGES ── */
     .packages-section { background: var(--cream); }
     .packages-intro { text-align: center; max-width: 640px; margin: 0 auto 40px; }
@@ -1076,9 +970,6 @@
 
     /* ── RESPONSIVE ── */
     @media (max-width: 1024px) {
-      .video-grid { grid-template-columns: 1fr 1fr; }
-      .v-wide { grid-column: span 2; }
-      .v-tall { grid-row: auto; }
       .pkg-grid { grid-template-columns: 1fr 1fr; }
       .addon-grid { grid-template-columns: 1fr 1fr; }
       nav { padding: 0 24px; }
@@ -1123,10 +1014,6 @@
       .hero-badge { display: none; }
       .announce { font-size: 12px; }
       .announce .hide-sm { display: none; }
-      .video-grid { grid-template-columns: 1fr; }
-      .v-wide { grid-column: auto; min-height: 300px; }
-      .v-tall { min-height: 420px; }
-      .tour-strip { grid-template-columns: 1fr; }
       .pkg-grid { grid-template-columns: 1fr; }
       .addon-grid { grid-template-columns: 1fr; }
       .addons { padding: 28px 22px 20px; }
@@ -1149,7 +1036,6 @@
     <ul class="nav-links">
       <li><a href="#services">Services</a></li>
       <li><a href="#packages">Packages</a></li>
-      <li><a href="#video">Video</a></li>
       <li><a href="#portfolio">Portfolio</a></li>
       <li><a href="#process">How It Works</a></li>
       <li><a href="#faq">FAQ</a></li>
@@ -1386,67 +1272,6 @@
     </div>
   </div>
 
-  <!-- VIDEO -->
-  <div class="section-full video-section" id="video">
-    <div class="section" style="padding-top:100px; padding-bottom:100px;">
-      <div class="video-intro reveal">
-        <div>
-          <span class="overline">Video Options</span>
-          <h2 class="display-heading" style="margin-bottom:0;">Listings that move,<br><em class="grad-text">sell faster.</em></h2>
-        </div>
-        <p class="body-large">From a polished cinematic film to a quick vertical tour for Instagram and TikTok, pick the format that fits the listing and the feed.</p>
-      </div>
-
-      <div class="video-grid">
-        <div class="v-card v-wide reveal">
-          <img src="/images/img-exterior2.jpg" alt="Open white and green kitchen">
-          <span class="v-format fmt-gold">16:9 · HD</span>
-          <div class="v-name">HD Cinematic Video</div>
-          <p class="v-desc">A full listing film covering the interior and exterior with drone footage. Built for MLS, YouTube, and your listing website.</p>
-          <div class="v-price">from <strong>$325</strong></div>
-        </div>
-        <div class="v-card v-tall reveal reveal-delay-1">
-          <img src="/images/img-aerial3.jpg" alt="Brick home exterior">
-          <span class="v-format fmt-champagne">9:16 · Vertical</span>
-          <div class="v-name">Social Media Vertical Tour</div>
-          <p class="v-desc">A vertical walkthrough with you on camera, ready for Instagram Reels, Facebook, and TikTok.</p>
-          <div class="v-price"><strong>$165</strong></div>
-        </div>
-        <div class="v-card reveal reveal-delay-2">
-          <img src="/images/img-aerial2.jpg" alt="Aerial drone view of a neighborhood in fall">
-          <span class="v-format fmt-gold-light">Drone · 2 min</span>
-          <div class="v-name">Aerial Video</div>
-          <p class="v-desc">A 2-minute aerial video of the property and surroundings. Branding included free.</p>
-          <div class="v-price">add-on <strong>$135</strong></div>
-        </div>
-        <div class="v-card reveal reveal-delay-3">
-          <img src="/images/img-exterior1.jpg" alt="Kitchen with island and pendant lights">
-          <span class="v-format fmt-white">9:16 · Walkthrough</span>
-          <div class="v-name">Vertical Walkthrough</div>
-          <p class="v-desc">A social-style walkthrough of the home, no agent on camera needed. Included in Social Seller, Showcase Elite, and Grand Slam.</p>
-          <div class="v-price">from <strong>$345</strong> <span style="opacity:.7">in packages</span></div>
-        </div>
-      </div>
-
-      <div class="tour-strip">
-        <div class="tour-item reveal">
-          <div>
-            <div class="ti-name">Zillow 3D Home Tour + Floor Plan</div>
-            <div class="ti-desc">Interactive 3D tour with a 2D floor plan, built for Zillow Showcase.</div>
-          </div>
-          <div class="ti-price"><small>from</small>$150</div>
-        </div>
-        <div class="tour-item reveal reveal-delay-1">
-          <div>
-            <div class="ti-name">Matterport 3D Tour</div>
-            <div class="ti-desc">Full 3D model of the home with 6 months of hosting.</div>
-          </div>
-          <div class="ti-price"><small>from</small>$250</div>
-        </div>
-      </div>
-    </div>
-  </div>
-
   <!-- PORTFOLIO -->
   <div class="section-full portfolio-section" id="portfolio">
     <div class="section" style="padding-top:100px; padding-bottom:100px;">
@@ -1624,8 +1449,8 @@
           <li><a href="#services">Photography</a></li>
           <li><a href="#services">Aerial Drone</a></li>
           <li><a href="#services">3D Virtual Tours</a></li>
-          <li><a href="#video">Cinematic Video</a></li>
-          <li><a href="#video">Social Video Tours</a></li>
+          <li><a href="#packages">Cinematic Video</a></li>
+          <li><a href="#packages">Social Video Tours</a></li>
           <li><a href="#services">Floor Plans</a></li>
         </ul>
       </div>
