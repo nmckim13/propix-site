@@ -1,4 +1,21 @@
 {
   "outputDirectory": ".",
-  "cleanUrls": true
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/work",
+      "destination": "/#portfolio",
+      "permanent": true
+    },
+    {
+      "source": "/contact",
+      "destination": "/#faq",
+      "permanent": true
+    },
+    {
+      "source": "/cart",
+      "destination": "/#packages",
+      "permanent": true
+    }
+  ]
 }
